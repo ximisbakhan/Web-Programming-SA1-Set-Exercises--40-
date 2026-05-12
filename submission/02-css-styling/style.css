@@ -1,0 +1,54 @@
+body {
+  background-color: #c0c0c0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.wrapper {
+  background-color: #ffffff;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px 40px 40px 40px;
+  border-radius: 12px;
+}
+
+h1 {
+  color: #2e7d00;
+  font-size: 3.5rem;
+  text-align: center;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #2e7d00;
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 900;
+}
+
+p {
+  color: #000000;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.did-you-know {
+  background-color: #2e7d00;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 20px 0;
+}
+
+.did-you-know h3 {
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 900;
+  margin: 0 0 10px 0;
+}
+
+.did-you-know p {
+  color: #ffffff;
+  margin: 0;
+}

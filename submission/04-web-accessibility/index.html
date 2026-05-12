@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Wandering Photographer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+      <img src="TheDivider.png" alt="Decorative divider" class="divider" />
+      <a href="#basket" aria-label="View shopping basket">
+        <img src="shopping.svg" alt="" aria-hidden="true" class="cart-icon" />
+        <span class="sr-only">Shopping basket</span>
+      </a>
+    </header>
+
+    <main id="main-content">
+      <section aria-label="Photo gallery">
+        <article class="photo-item">
+          <img
+            src="OceanPhoto.jpg"
+            alt="A vast blue ocean viewed from an ice ledge in Greenland, with a bright sky at the horizon"
+          />
+          <p>
+            This was from a fabulous trip to the cost of Greenland with my
+            family. The water was lovely- but very cold!
+          </p>
+          <button type="button" aria-label="Add Greenland ocean photo to basket">
+            Add to basket
+          </button>
+        </article>
+
+        <article class="photo-item">
+          <img
+            src="BridgePhoto.jpg"
+            alt="Looking up at the red steel towers and cables of the Golden Gate Bridge against a blue sky"
+          />
+          <p>A picture of the Golden Gate Bridge. New York! New York!</p>
+          <button type="button" aria-label="Add Golden Gate Bridge photo to basket">
+            Add to basket
+          </button>
+        </article>
+
+        <article class="photo-item">
+          <img
+            src="ValleyPhoto.jpg"
+            alt="A wide glacial river valley in Greenland with mountains and clouds reflected in still water"
+          />
+          <p>
+            Another great photo from Greenland. It's a river valley where a
+            glacier used to be.
+          </p>
+          <button type="button" aria-label="Add Greenland valley photo to basket">
+            Add to basket
+          </button>
+        </article>
+
+        <article class="photo-item">
+          <img
+            src="WaterfallPhoto.jpg"
+            alt="A tall waterfall cascading through lush green vegetation surrounded by tropical forest"
+          />
+          <p>
+            The waterfall made such a lovely sound. I could have fallen asleep!
+          </p>
+          <button type="button" aria-label="Add waterfall photo to basket">
+            Add to basket
+          </button>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Copyright The Wondering Photographer 2018.</p>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">About me</a></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
